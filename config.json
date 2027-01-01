@@ -61,7 +61,7 @@
       "title": "UshuruQuest — Learn KRA & Kenyan Taxes",
       "tagline": "Interactive platform for learning KRA and Kenyan taxes through bite-sized lessons, quizzes, and tax calculators in 7 Kenyan languages.",
       "category": "web",
-      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80",
+      "image": "https://github.com/ray398/portfolio-data/blob/main/images/ushuruquest.PNG",
       "tags": ["React", "TypeScript", "Vite", "Tailwind CSS", "i18n"],
       "demoUrl": "https://learn-kra.vercel.app/",
       "githubUrl": "https://github.com/ray398/learn-kra",
