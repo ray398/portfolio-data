@@ -55,6 +55,28 @@
         { "label": "Vector Search", "val": "< 50ms Index Scan" },
         { "label": "Type Safety", "val": "100% Strict TypeScript" }
       ]
+    },
+    {
+      "id": "ushuruquest-learn-kra",
+      "title": "UshuruQuest — Learn KRA & Kenyan Taxes",
+      "tagline": "Interactive platform for learning KRA and Kenyan taxes through bite-sized lessons, quizzes, and tax calculators in 7 Kenyan languages.",
+      "category": "web",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80",
+      "tags": ["React", "TypeScript", "Vite", "Tailwind CSS", "i18n"],
+      "demoUrl": "https://learn-kra.vercel.app/",
+      "githubUrl": "https://github.com/ray398/learn-kra",
+      "overview": "UshuruQuest makes learning KRA compliance and the Kenyan tax system playful and accessible through interactive lessons, quizzes, and practical tax calculators.",
+      "challenge": "Making complex Kenyan tax rules easy to understand for everyday citizens across diverse linguistic backgrounds.",
+      "architecture": [
+        "Interactive lesson and quiz engine with instant feedback.",
+        "Built-in Kenyan tax calculators for practical real-world scenarios.",
+        "Multilingual support across 7 languages: English, Kiswahili, Kikuyu, Dholuo, Ekegusii, Kalenjin, and Kikamba."
+      ],
+      "metrics": [
+        { "label": "Languages", "val": "7 Kenyan Languages" },
+        { "label": "Tools", "val": "Quizzes & Calculators" },
+        { "label": "Deployment", "val": "Live on Vercel" }
+      ]
     }
   ],
 
